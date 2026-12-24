@@ -276,7 +276,14 @@ L'ADR complet est dans `docs/adr/009-seuil-par-le-cout.md`. En résumé :
 
 Branche, commits, lien de la pull request, état de la CI (verte ?), tag :
 
-(à compléter : branche `tp10`, lien de la pull request, état de la CI, tag `v1.0.0`)
+- Dépôt : https://github.com/Salah-Haitam/tp10 (le projet est dans `TP/TP10`, le workflow dans `.github/workflows/ci.yml` à la racine)
+- Branche : `tp10`, partie de `main`
+- Commits :
+  - `17359d7` Initialise le dépôt du TP10 (sur `main`)
+  - `1904e12` TP10 : seuil par le coût, explications, tests de comportement et fiche du modèle
+- Pull request : https://github.com/Salah-Haitam/tp10/pull/1
+- CI : **verte**. Job `test` (ruff, entraînement, 133 tests) en 1 min 51 s, puis job `image` (`docker build`) en 53 s : https://github.com/Salah-Haitam/tp10/actions/runs/51574966726
+- Tag `v1.0.0` : (à compléter après la fusion de la pull request)
 
 ## 8. Ce qui reste flou
 
