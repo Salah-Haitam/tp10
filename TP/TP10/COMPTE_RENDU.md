@@ -240,7 +240,11 @@ Dernière ligne de `python -m pytest` à la fin :
 
 Le tag `v1.0.0` et l'image publiée sur `ghcr.io` (lien) :
 
-(à compléter après le `git push --tags`)
+- Tag : [`v1.0.0`](https://github.com/Salah-Haitam/tp10/releases/tag/v1.0.0), sur le commit `184578a` de `main`
+- Image : `ghcr.io/salah-haitam/maintai:v1.0.0` (https://github.com/users/Salah-Haitam/packages/container/package/maintai)
+- Run qui l'a publiée : https://github.com/Salah-Haitam/tp10/actions/runs/51576634019
+
+La première publication a échoué avec `permission_denied: write_package`. Le paquet `maintai` existait déjà (versions `v0.5.0` et `v0.5.1`, publiées depuis le dépôt `session9`), et le nouveau dépôt n'avait pas le droit d'y écrire. Il a fallu ajouter `tp10` avec le rôle Write dans « Manage Actions access », dans les réglages du paquet, puis relancer le job `image`.
 
 ## 5. Décision : l'ADR 009 « le seuil par le coût »
 
@@ -283,7 +287,8 @@ Branche, commits, lien de la pull request, état de la CI (verte ?), tag :
   - `1904e12` TP10 : seuil par le coût, explications, tests de comportement et fiche du modèle
 - Pull request : https://github.com/Salah-Haitam/tp10/pull/1
 - CI : **verte**. Job `test` (ruff, entraînement, 133 tests) en 1 min 51 s, puis job `image` (`docker build`) en 53 s : https://github.com/Salah-Haitam/tp10/actions/runs/51574966726
-- Tag `v1.0.0` : (à compléter après la fusion de la pull request)
+- Pull request #2 : https://github.com/Salah-Haitam/tp10/pull/2. Elle ajoute ce compte rendu, poussé sur `tp10` juste après la fusion de la #1.
+- Tag `v1.0.0` sur `main` (commit `184578a`). Il a publié l'image `ghcr.io/salah-haitam/maintai:v1.0.0` (voir la partie 4).
 
 ## 8. Ce qui reste flou
 
